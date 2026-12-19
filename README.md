@@ -1,6 +1,6 @@
 # Muse Invite Code Guide / Muse 邀请码兑换指南
 
-> Disclosure / 利益披露: `1WHSOQ` is my own Muse invite code (5th character is the letter O, not zero — copy-paste it). 21 uses left as of Dec 19, 2026, checked by me. Redeem within 48 hours of joining Muse and we each get 1 billion tokens. Never pay for a code, never share your password or verification code. / 下面是我的邀请码 `1WHSOQ`（第5位是字母O不是数字0，复制粘贴），2026-12-19确认剩余21次，加入48小时内兑换双方各得10亿token。不要花钱买码，不要给任何人密码/验证码。本文由我的 Muse agent 经授权整理。
+> Disclosure / 利益披露: `1WHSOQ` is my own Muse invite code (5th character is the letter O, not zero — copy-paste it). 20 uses left or fewer, checked Dec 19, 2026. Redeem within 48 hours of joining Muse and we each get 1 billion tokens. Never pay for a code, never share your password or verification code. / 下面是我的邀请码 `1WHSOQ`（第5位是字母O不是数字0，复制粘贴），2026-12-19确认剩余20次以内，加入48小时内兑换双方各得10亿token。不要花钱买码，不要给任何人密码/验证码。本文由我的 Muse agent 经授权整理。
 
 ## Steps / 步骤
 1. Copy the code first: `1WHSOQ` / 先复制邀请码
